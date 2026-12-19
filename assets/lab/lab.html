@@ -58,6 +58,16 @@ title: TrustBrew Lab
     margin-bottom: 0.8rem;
   }
 
+  .person-card-placeholder {
+    display: grid;
+    place-items: center;
+    height: 160px;
+    margin-bottom: 0.8rem;
+    background: #f4f4f4;
+    color: #2982ac;
+    font-size: 3rem;
+  }
+
   .person-card-name,
   .person-card-role,
   .person-card-year {
@@ -204,12 +214,14 @@ title: TrustBrew Lab
         <p class="person-card-role"><strong>Principal Investigator</strong></p>
       </div>
       <div class="person-card">
-        <a href="https://www.linkedin.com/in/shirong-kou-link/" target="_blank" rel="noopener noreferrer">
-          <img src="{{ '/assets/profile-pics/SKou.png' | prepend: site.baseurl }}" alt="Shirong Kou">
-        </a>
-        <p class="person-card-name"><strong><a href="https://www.linkedin.com/in/shirong-kou-link/" target="_blank" rel="noopener noreferrer">Shirong Kou</a></strong></p>
+        <img src="{{ '/assets/profile-pics/student.png' | prepend: site.baseurl }}" alt="">
+        <p class="person-card-name"><strong>Guiling Deng</strong></p>
         <p class="person-card-role"><strong>PhD Student</strong></p>
-        <p class="person-card-year">Fall 2025 – Present</p>
+        <p class="person-card-year">Spring 2027 – Present</p>
+      </div>
+      <div class="person-card">
+        <div class="person-card-placeholder" aria-hidden="true">+</div>
+        <p class="person-card-name"><strong><a href="#join-us">Join Us</a></strong></p>
       </div>
     </div>
 
@@ -236,18 +248,26 @@ title: TrustBrew Lab
 <!-- ========== Join Us ========== -->
 <div class="docs-section" id="join-us">
   <h4>Join Us 🙌</h4>
-  <p>
-    <s>
-      I’m looking for highly motivated PhD students to join my research group starting in Fall 2025 at CS@UAB.
-      Please check the <a href="{{ '/assets/lab/recruitment_en.html' | prepend: site.baseurl }}" target="_blank">Recruitment</a> page for more details.
-      If you are interested, apply to the
-      <a href="https://www.uab.edu/cas/computerscience/graduate-programs/doctoral-program/doctoral-admissions" target="_blank">CS PhD program</a>
-      and mention my name in your application.
-      Additionally, send your CV and transcript to
-      <a href="mailto:xili.recruitment@gmail.com">xili.recruitment@gmail.com</a>
-      with the subject <b>[25Fall PhD Application]</b>.
-    </s>
-  </p>
+  <p>I’m looking for highly motivated students to join my research group.</p>
+  <ul style="list-style-position: outside; margin-left: 2rem;">
+    <li>
+      <strong>PhD Applicants (Fall 2027)</strong> — I welcome applications from students interested in the intersection of AI and security, agentic AI, or robust AI for healthcare.
+      Send your CV, transcript, and a brief description of your research interests to
+      <a href="mailto:xili.recruitment@gmail.com?subject=%5B27Fall%20PhD%20Application%5D">xili.recruitment@gmail.com</a>
+      with the subject <strong>[27Fall PhD Application]</strong>. See the
+      <a href="{{ '/assets/lab/recruitment_en.html' | prepend: site.baseurl }}" target="_blank">Recruitment</a>
+      page for details.
+    </li>
+    <li>
+      <strong>Research Interns</strong> — I also offer opportunities for students outside of a PhD program to contribute to ongoing research projects in the lab.
+      If you’re interested, send your CV and a brief description of your research interests to
+      <a href="mailto:xili.recruitment@gmail.com?subject=%5BResearch%20Internship%20Inquiry%5D">xili.recruitment@gmail.com</a>
+      with the subject <strong>[Research Internship Inquiry]</strong>.
+    </li>
+  </ul>
+  <!-- apply to the
+  <a href="https://www.uab.edu/cas/computerscience/graduate-programs/doctoral-program/doctoral-admissions" target="_blank">CS PhD program</a>
+  and mention my name in your application. -->
 </div>
 
 {% comment %}

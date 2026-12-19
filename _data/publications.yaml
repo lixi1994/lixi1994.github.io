@@ -1,6 +1,11 @@
 papers:
-  - title: "One Prompt across Modalities: Unified Robustness and Safety Adaptation for Vision-Language Models."
-    authors: "Shirong Kou, Shu Zhao, Cheng Han, Zhuowen Tu, <b>Xi Li</b>"
+  - title: "MARS: Modality-Agnostic Robustness and Safety Adaptation for Multi-Modal Large Language Models"
+    authors: "Guiling Deng, Falong Fan, Shirong Kou, Shu Zhao, Cheng Han, Zhuowen Tu, <b>Xi Li</b>"
+    venue: "Under review, 2026"
+    label: P
+
+  - title: "Small Agents, High-Yield Attacks: Automated Jailbreaking under Tight Budgets"
+    authors: "Falong Fan, Xiangchen Li, Qizhen Lan, Miaomiao Zhang, Zhaohan Xi, <b>Xi Li</b>"
     venue: "Under review, 2026"
     label: P
 
@@ -10,9 +15,9 @@ papers:
     label: P
 
   - title: "ParaGen-Bench: A Benchmark for Neural Network Parameter Generation."
-    authors: "Chenjia Li, Ruiquan Huang, Yusen Zhang, Lingjuan Lyu, <b>Xi Li</b>, Jiaqi Wang"
-    venue: "Under review, 2026"
-    label: P
+    authors: "Chenjia Li, Ruiquan Huang, Yusen Zhang, <b>Xi Li</b>, Jiaqi Wang"
+    venue: "ICLR, 2026"
+    label: C
 
   - title: "SaRA: Sink-aware Representation Allocation for Restoring Visual Semantics in Multimodal LLMs."
     authors: "Huan Ma, Yiyang Liu, James Chenhao Liang, Qihao Ye, Chole Lou, <b>Xi Li</b>, Dongfang Liu, Qifan Wang, Tianyang Wang, Cheng Han"
